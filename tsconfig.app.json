@@ -1,0 +1,81 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "rootDir": "./src",
+    "baseUrl": "./src",
+    "alwaysStrict": true,
+    "typeRoots": ["./src/types","./node_modules/@types"],
+    "paths": {
+      "containers":["./containers"],
+      "components":["./components"],
+      "utils":["./utils"],
+      "assets":["./assets"],
+      "hooks":["./hooks"],
+      "constants":["./constants"],
+
+    },
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": false,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true
+  },
+  "include": ["src/**/*","src/declaration.d.ts" ],
+  "exclude": ["node_modules","build","src/public"]
+}
+// {
+//   "compilerOptions": {
+//     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+//     "target": "ES2022",
+//     "useDefineForClassFields": true,
+//     "lib": ["ES2022", "DOM", "DOM.Iterable"],
+//     "module": "ESNext",
+//     "skipLibCheck": true,
+
+//     /* Bundler mode */
+//     "moduleResolution": "bundler",
+//     "allowImportingTsExtensions": true,
+//     "verbatimModuleSyntax": true,
+//     "moduleDetection": "force",
+//     "noEmit": true,
+//     "jsx": "react-jsx",
+//     "rootDir": "./src",
+//     "baseUrl": "./src",
+//     "alwaysStrict": true,
+//     "typeRoots": ["./src/types", "./node_modules/@types"],
+//     "paths": {
+//       "containers/*": ["./containers/*"],
+//       "components/*": ["./components/*"],
+//       "utils/*": ["./utils/*"],
+//       "assets/*": ["./assets/*"],
+//       "hooks/*": ["./hooks/*"],
+//       "constants/*": ["./constants/*"]
+//     },
+
+//     /* Linting / Strictness */
+//     "strict": true,
+//     "noUnusedLocals": true,
+//     "noUnusedParameters": true,
+//     "erasableSyntaxOnly": false,
+//     "noFallthroughCasesInSwitch": true,
+//     "noUncheckedSideEffectImports": true
+//   },
+//   "include": ["src/**/*", "src/declaration.d.ts"],
+//   "exclude": ["node_modules", "build", "src/public"]
+// }
